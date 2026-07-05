@@ -251,5 +251,5 @@ const yuktakshar = {
         // "edý" → reph floats right: base=dý, reph=ð → "dýð"
         // This is handled by the reph engine, but add explicit:
         "dý"   : "dý" , // ୟ + ya-phala (pass-through, reph engine places ð)
-        "~ý"   : "dý" , // ଯ + ya-phala → same glyph as ୟ+ya-phala
+        //"~ý"   : "dý" , // ଯ + ya-phala → same glyph as ୟ+ya-phala
 };
