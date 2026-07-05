@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unicode Odia to Akruti Converter</title>
+    <meta name="description" content="Convert Unicode Odia text to Akruti ASCII font encoding">
+    <meta name="keywords" content="Odia, Unicode, Akruti, Font Converter, ASCII, Odia Script">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">Unicode Odia to Akruti Converter</h1>
+            <p class="subtitle">Convert Unicode Odia text to Akruti ASCII encoding</p>
+        </header>
+
+        <main class="main-content">
+            <div class="converter-section">
+                <div class="input-section">
+                    <div class="section-header">
+                        <h2>Unicode Input</h2>
+                        <div class="stats" id="input-stats">
+                            <span class="stat">Words: <span id="input-words">0</span></span>
+                            <span class="stat">Chars: <span id="input-chars">0</span></span>
+                        </div>
+                    </div>
+                    <textarea 
+                        id="unicode-input" 
+                        placeholder="Type or paste Unicode Odia text here..."
+                        spellcheck="false"
+                    ></textarea>
+                </div>
+
+                <div class="controls">
+                    <button id="convert-btn" class="btn btn-primary">
+                        <span class="btn-icon">→</span>
+                        Convert to Akruti
+                    </button>
+                    <button id="clear-btn" class="btn btn-secondary">
+                        <span class="btn-icon">✕</span>
+                        Clear All
+                    </button>
+                    <button id="swap-btn" class="btn btn-outline">
+                        <span class="btn-icon">⇄</span>
+                        Swap
+                    </button>
+                </div>
+
+                <div class="output-section">
+                    <div class="section-header">
+                        <h2>Akruti Output</h2>
+                        <div class="stats" id="output-stats">
+                            <span class="stat">Words: <span id="output-words">0</span></span>
+                            <span class="stat">Chars: <span id="output-chars">0</span></span>
+                        </div>
+                    </div>
+                    <textarea 
+                        id="akruti-output" 
+                        placeholder="Akruti ASCII output will appear here..."
+                        readonly
+                        spellcheck="false"
+                    ></textarea>
+                    <div class="output-actions">
+                        <button id="copy-btn" class="btn btn-small">
+                            <span class="btn-icon">📋</span>
+                            Copy Output
+                        </button>
+                        <button id="download-btn" class="btn btn-small">
+                            <span class="btn-icon">💾</span>
+                            Download
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <h3>Features</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h4>🔄 Live Conversion</h4>
+                        <p>See conversion happen as you type (optional)</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>📝 Rich Text Support</h4>
+                        <p>Handles conjuncts, matras, and special characters</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>📱 Mobile Friendly</h4>
+                        <p>Works seamlessly on all devices</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>⚡ Fast & Accurate</h4>
+                        <p>Precise Unicode to Akruti mapping</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="example-section">
+                <h3>Example</h3>
+                <div class="example-card">
+                    <div class="example-input">
+                        <strong>Unicode Input:</strong>
+                        <p>ଆମର ୱେବସାଇଟ୍‌କୁ ସ୍ୱାଗତ</p>
+                    </div>
+                    <div class="example-arrow">↓</div>
+                    <div class="example-output">
+                        <strong>Akruti Output:</strong>
+                        <p>@ûce ùIßaiûAUþ‌Kê ißûMZ</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Unicode Odia to Akruti Converter - Modern font encoding conversion tool</p>
+        </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="mappings.js"></script>
+    <script src="converter.js"></script>
+</body>
+</html>
